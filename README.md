@@ -1,4 +1,4 @@
-# sales-analytics-powerbi-dashboard
+
 # 📈 Sales Analytics Dashboard (Power BI)
 
 ## 📌 Project Overview
